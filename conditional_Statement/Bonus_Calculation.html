@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        experience = Number(prompt("Experience: "))
+        rating = Number(prompt("Rating: "))
+        salary = Number(prompt("Salary: "))
+        
+        if(experience>=5){
+            if(rating>=4){
+                if(salary <50000){
+                    bonus = salary/5
+                }
+                else{
+                    bonus = salary/10
+                }
+            }
+            else{
+                bonus = salary/20
+            }
+        }
+        else{
+            bonus = 0
+        }
+        console.log("Bonus: ",bonus)
+    </script>
+</body>
+</html>

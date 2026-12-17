@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        cart = Number(prompt("Enter Cart Value: "))
+        user = Number(prompt("Enter User Type: "))
+        if(cart >= 5000){
+            if(user == "premium"){
+                value = cart - (cart*2)/10
+            }
+            else{
+                value = cart - cart/10
+            }
+        }
+        else if (cart >= 2000){
+            value = cart - (cart)/20
+        }
+        else{
+            value = cart
+        }
+
+        console.log("Final Amount: ",value)
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        Units = Number(prompt("Enter Units: "))
+        if(Units>=100){
+            if(Units>=300){
+                category = "High Usage"
+            }
+            else if(Units>= 200){
+                category = "Moderate Usage"
+            }
+            else{
+                category = "Normal Usage"
+            }
+        }
+        else{
+            category = "Low Usage"
+        }
+        console.log("Usage Category: ",category)
+    </script>
+</body>
+</html>

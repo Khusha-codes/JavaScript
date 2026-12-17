@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+salary = Number(prompt("Enter your Salary: "))
+score = Number(prompt("Enter Credit score: "))
+Loans = Number(prompt("Enter Number of Existing Loans: "))
+found = false
+
+if(salary>=30000){
+    found = true
+}
+else if (score >= 750){
+    found = true
+}
+else if (Loans < 2){
+   found = true 
+}
+else{
+    found = false
+}
+
+if(found){
+    console.log("Loan Status: Approve")
+}
+else{
+    console.log("Loan Status: Rejected")
+}
+    </script>
+    
+</body>
+</html>

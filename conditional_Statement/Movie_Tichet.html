@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        age = Number(prompt("Enter Age: "))
+        time = prompt("Enter Show Time: ")
+        day = prompt("Enter Day")
+
+        if(age<18){
+            if(time == "morning"){
+                price = 100
+            }
+            else{
+                price = 150
+            }
+        }
+        else{
+            if(time = "evenig"){
+                if(day = "weekend"){
+                    price = 300
+                }
+                else{
+                    250
+                }
+            }
+            else{
+                price = 200
+            }
+        }
+
+        console.log("Ticket Price",price)
+    </script>
+</body>
+</html>
