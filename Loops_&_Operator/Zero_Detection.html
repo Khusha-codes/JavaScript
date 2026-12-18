@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        num = prompt("Enter number: ")
+        digit = ""
+        count = 0
+        flag = 0
+        for(i=num.length-1;i>=0;i--){
+            if(num[i] == 0){
+                flag = 1
+                break
+            }
+            digit += num[i] + " "
+            count += 1
+        }
+        if(flag == 1){
+            console.log("digit Processed",digit)
+            console.log("Count",count)
+            console.log("Zero Found-Process Stopped")
+        }
+        else{
+            console.log("digit Processed",digit)
+            console.log("Count",count)
+            console.log("No Zero Found")
+        }
+    </script>
+</body>
+</html>

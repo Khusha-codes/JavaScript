@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        num = prompt("Enter Number: ")
+        prd = ""
+        sum = 0
+        s = Number(num)
+        for(i=0;i<num.length-1;i++){
+            prd+= (num[i]*num[i+1]) + " "
+            sum+= (num[i]*num[i+1])
+            if(s>(num[i]*num[i+1])){
+                s = (num[i]*num[i+1])
+            }
+        }
+        console.log("Product:",prd)
+        console.log("Sum:",sum)
+        console.log("Smallest:",s)
+        if(sum/num.length==0){
+            console.log("Stable Number")
+        }
+        else{
+            console.log("Unstable Number")
+        }
+    </script>
+</body>
+</html>
